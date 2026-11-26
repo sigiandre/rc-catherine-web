@@ -1,16 +1,16 @@
-# React + Vite
+# RC Catherine Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web frontend desarrollada en **React** para operar el flujo comercial, de facturación, cobranzas y despacho del sistema ERP de **Representaciones Catherine** conectado a **RCCatherine API**.
 
-Currently, two official plugins are available:
+## Funcionalidades principales
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Ventas y facturación (`VentasPage`):** creación de órdenes de venta desde la interfaz, emisión de comprobantes (`BOLETA` / `FACTURA`) y registro de pagos con actualización en tiempo real del estado, total, monto pagado y saldo pendiente.
+* **Seguimiento de estados:** visualización clara del ciclo de cada orden (`RESERVADA` → `FACTURADA` → `DESPACHADA`) y número de tracking de agencia.
+* **Integración con el resto del ERP:** navegación integrada con catálogo, clientes, inventario/kardex y despacho/GRE.
 
-## React Compiler
+## Variables de entorno y ejecución
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Crea un archivo `.env` en la raíz del proyecto con la URL base de la API:
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```env
+VITE_API_URL=http://localhost:5000/api
