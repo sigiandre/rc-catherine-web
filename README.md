@@ -14,3 +14,12 @@ Aplicación web frontend desarrollada en **React** para operar el flujo comercia
 
 ```env
 VITE_API_URL=http://localhost:5000/api
+
+2. Instala dependencias y levanta el servidor de desarrollo:
+
+npm install
+npm run dev
+
+3. Para generar el paquete de producción:
+
+npm run build
